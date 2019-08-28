@@ -1,5 +1,13 @@
 Welcome to the keep2shareSDK wiki!
 
+`Download:`
+[https://github.com/jamesheck2019/keep2shareSDK/releases](https://github.com/jamesheck2019/keep2shareSDK/releases)<br>
+`Help:`
+[https://github.com/jamesheck2019/keep2shareSDK/wiki](https://github.com/jamesheck2019/keep2shareSDK/wiki)<br>
+
+# Functions:
+[https://github.com/jamesheck2019/keep2shareSDK/blob/master/IClient.cs](https://github.com/jamesheck2019/keep2shareSDK/blob/master/IClient.cs)
+
 # Example:
 ```vb.net
 Dim tkn = Await keep2shareSDK.GetToken.Get_Token(TextBox2.Text, TextBox1.Text)
