@@ -1,11 +1,11 @@
 ## keep2shareSDK
 
 `Download:`
-[https://github.com/jamesheck2019/YandexSDK/releases](https://github.com/jamesheck2019/YandexSDK/releases)<br>
+[https://github.com/jamesheck2019/keep2shareSDK/releases](https://github.com/jamesheck2019/keep2shareSDK/releases)<br>
 `NuGet:`
-[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.YandexDiskSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.YandexDiskSDK/)<br>
+[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.keep2shareSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.keep2shareSDK/)<br>
 `Help:`
-[https://github.com/jamesheck2019/YandexSDK/wiki](https://github.com/jamesheck2019/YandexSDK/wiki)<br>
+[https://github.com/jamesheck2019/keep2shareSDK/wiki](https://github.com/jamesheck2019/keep2shareSDK/wiki)<br>
 
 # Features
 * Assemblies for .NET 4.5.2
